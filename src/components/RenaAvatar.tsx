@@ -20,7 +20,7 @@ export function RenaAvatar({size = 'md', className = ''}: RenaAvatarProps) {
     >
       {!imgError ? (
         <img
-          src="/assets/aistudio/image_13721ac7.png"
+          src={`${import.meta.env.BASE_URL}assets/aistudio/image_13721ac7.png`}
           alt="RenaGPT profil fotoğrafı"
           referrerPolicy="no-referrer"
           onError={() => setImgError(true)}
