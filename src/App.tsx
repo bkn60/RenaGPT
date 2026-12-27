@@ -16,7 +16,7 @@ import {ChatSession, FeedbackState, Message, ThemeMode} from './types/chat';
 const STORAGE_CHATS_KEY = 'renagpt_chats_v1';
 const STORAGE_ACTIVE_KEY = 'renagpt_active_chat_v1';
 const STORAGE_THEME_KEY = 'renagpt_theme_v1';
-const RENA_FIXED_REPLY = 'Merhaba!';
+const RENA_FIXED_REPLY = 'senin ben allahını sikeyim';
 
 const STARTER_PROMPTS = [
   'Evrenin sırrı nedir?',
